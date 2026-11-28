@@ -736,6 +736,24 @@
   "texte_facebook": ""
  },
  {
+  "id": "j01-ce-que-comprend-la-location",
+  "date": "2027-01-21T18:30",
+  "type": "publication",
+  "theme": "Hors saison",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "j01-ce-que-comprend-la-location-1.jpg",
+   "j01-ce-que-comprend-la-location-2.jpg",
+   "j01-ce-que-comprend-la-location-3.jpg",
+   "j01-ce-que-comprend-la-location-4.jpg"
+  ],
+  "texte_instagram": "Ce que comprend la location, en quatre points.\n\nLe matériel arrive prêt à l’eau : eFoil ou Seabob, batteries chargées, gilet à votre taille, casque, télécommande et leash.\n\nLa livraison se fait où vous êtes — plage, villa, ponton, mouillage ou directement à bord.\n\nLe briefing prend dix minutes à terre. En fin de session, on revient chercher le matériel.\n\nVous ne portez rien, vous ne rincez rien, vous ne stockez rien. Indiquez-nous vos dates.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#efoil #seabob #corse #corsica #locationbateau",
+  "texte_facebook": "Ce que comprend la location, en quatre points.\n\nLe matériel arrive prêt à l’eau : eFoil ou Seabob, batteries chargées, gilet à votre taille, casque, télécommande et leash.\n\nLa livraison se fait où vous êtes — plage, villa, ponton, mouillage ou directement à bord.\n\nLe briefing prend dix minutes à terre. En fin de session, on revient chercher le matériel.\n\nVous ne portez rien, vous ne rincez rien, vous ne stockez rien. Indiquez-nous vos dates.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#efoil #seabob #corse #corsica #locationbateau"
+ },
+ {
   "id": "st-question-peut-on-etre-deux-sur-la-meme-heure",
   "date": "2027-01-22T12:30",
   "type": "story",
@@ -811,6 +829,21 @@
   "texte_facebook": ""
  },
  {
+  "id": "j02-carte-cadeau",
+  "date": "2027-01-28T18:30",
+  "type": "publication",
+  "theme": "Hors saison",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "j02-carte-cadeau-1.jpg"
+  ],
+  "texte_instagram": "Un cadeau qui ne se range pas dans un placard.\n\nLa carte cadeau LocationeFoilCorse est valable un an. Celui qui la reçoit choisit sa date, son lieu et sa formule : une heure avec moniteur pour découvrir, ou la journée complète.\n\nOn s’occupe du reste : livraison, briefing, reprise.\n\nÉcrivez-nous pour en commander une.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#cadeau #efoil #seabob #corse #corsica",
+  "texte_facebook": "Un cadeau qui ne se range pas dans un placard.\n\nLa carte cadeau LocationeFoilCorse est valable un an. Celui qui la reçoit choisit sa date, son lieu et sa formule : une heure avec moniteur pour découvrir, ou la journée complète.\n\nOn s’occupe du reste : livraison, briefing, reprise.\n\nÉcrivez-nous pour en commander une.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#cadeau #efoil #seabob #corse #corsica"
+ },
+ {
   "id": "st-question-et-sil-y-a-du-vent",
   "date": "2027-01-29T12:30",
   "type": "story",
@@ -884,6 +917,21 @@
   ],
   "texte_instagram": "",
   "texte_facebook": ""
+ },
+ {
+  "id": "j03-livrer-dans-une-crique",
+  "date": "2027-02-04T18:30",
+  "type": "publication",
+  "theme": "Hors saison",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "j03-livrer-dans-une-crique-1.jpg"
+  ],
+  "texte_instagram": "On nous demande souvent si on livre « n’importe où ».\n\nLa réponse est oui, à condition de s’organiser. Les plus belles criques de Corse n’ont ni parking ni route : on y accède par la mer, ou à pied avec le matériel sur le dos.\n\nLes deux se font. Il faut juste le savoir à la réservation, pour prévoir le bon moyen et le bon horaire.\n\nIndiquez-nous le lieu, on vous dit comment on y arrive.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#corse #corsica #crique #efoil #seabob",
+  "texte_facebook": "On nous demande souvent si on livre « n’importe où ».\n\nLa réponse est oui, à condition de s’organiser. Les plus belles criques de Corse n’ont ni parking ni route : on y accède par la mer, ou à pied avec le matériel sur le dos.\n\nLes deux se font. Il faut juste le savoir à la réservation, pour prévoir le bon moyen et le bon horaire.\n\nIndiquez-nous le lieu, on vous dit comment on y arrive.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#corse #corsica #crique #efoil #seabob"
  },
  {
   "id": "st-question-cest-bruyant",
@@ -976,6 +1024,23 @@
   "texte_facebook": ""
  },
  {
+  "id": "j04-mouillage",
+  "date": "2027-02-11T18:30",
+  "type": "publication",
+  "theme": "Hors saison",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "j04-mouillage-1.jpg",
+   "j04-mouillage-2.jpg",
+   "j04-mouillage-3.jpg"
+  ],
+  "texte_instagram": "Une livraison au mouillage, ça se prépare en trois points.\n\nDe votre côté : une heure, une position, et un accès à la plateforme arrière.\n\nDe notre côté : le transfert du matériel, la mise à l’eau, le briefing à l’équipage ou aux invités, et la reprise en fin de journée.\n\nLes équipages avec qui nous travaillons en Corse donnent une heure et un point de rendez-vous. Ils n’ont rien d’autre à gérer.\n\nIndiquez-nous vos dates.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#yachting #mouillage #corse #corsica #efoil",
+  "texte_facebook": "Une livraison au mouillage, ça se prépare en trois points.\n\nDe votre côté : une heure, une position, et un accès à la plateforme arrière.\n\nDe notre côté : le transfert du matériel, la mise à l’eau, le briefing à l’équipage ou aux invités, et la reprise en fin de journée.\n\nLes équipages avec qui nous travaillons en Corse donnent une heure et un point de rendez-vous. Ils n’ont rien d’autre à gérer.\n\nIndiquez-nous vos dates.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#yachting #mouillage #corse #corsica #efoil"
+ },
+ {
   "id": "st-question-faut-il-un-permis",
   "date": "2027-02-12T12:30",
   "type": "story",
@@ -1049,6 +1114,21 @@
   ],
   "texte_instagram": "",
   "texte_facebook": ""
+ },
+ {
+  "id": "j05-ilots-du-sud",
+  "date": "2027-02-18T18:30",
+  "type": "publication",
+  "theme": "Hors saison",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "j05-ilots-du-sud-1.jpg"
+  ],
+  "texte_instagram": "Entre la Corse et la Sardaigne, un archipel de granit posé sur du turquoise.\n\nLavezzi, Cavallo, Piana, Ratino. L’eau y est transparente sur des dizaines de mètres, et le décor n’a pas d’équivalent en Méditerranée.\n\nC’est une réserve naturelle, et elle se respecte : on vole au large, jamais à l’intérieur du périmètre protégé.\n\nPour une journée dans le Sud, écrivez-nous.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#lavezzi #bonifacio #corse #corsica #efoil",
+  "texte_facebook": "Entre la Corse et la Sardaigne, un archipel de granit posé sur du turquoise.\n\nLavezzi, Cavallo, Piana, Ratino. L’eau y est transparente sur des dizaines de mètres, et le décor n’a pas d’équivalent en Méditerranée.\n\nC’est une réserve naturelle, et elle se respecte : on vole au large, jamais à l’intérieur du périmètre protégé.\n\nPour une journée dans le Sud, écrivez-nous.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#lavezzi #bonifacio #corse #corsica #efoil"
  },
  {
   "id": "st-question-peut-on-louer-a-la-journee",
@@ -1126,6 +1206,21 @@
   "texte_facebook": ""
  },
  {
+  "id": "j06-travailler-avec-un-equipage",
+  "date": "2027-02-25T18:30",
+  "type": "publication",
+  "theme": "Hors saison",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "j06-travailler-avec-un-equipage-1.jpg"
+  ],
+  "texte_instagram": "Une journée en mer qui commence bien, c’est une journée où personne n’a eu à charger quoi que ce soit.\n\nNous livrons l’eFoil et le Seabob à quai ou au mouillage, le matin, avant le départ. Mise à l’eau, reprise en fin de journée, matériel rincé et rechargé entre deux sorties.\n\nLes équipages avec qui nous travaillons donnent une heure et un ponton. Le reste est notre affaire.\n\nPréparons la saison 2027 maintenant.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#yachting #crew #corse #corsica #efoil",
+  "texte_facebook": "Une journée en mer qui commence bien, c’est une journée où personne n’a eu à charger quoi que ce soit.\n\nNous livrons l’eFoil et le Seabob à quai ou au mouillage, le matin, avant le départ. Mise à l’eau, reprise en fin de journée, matériel rincé et rechargé entre deux sorties.\n\nLes équipages avec qui nous travaillons donnent une heure et un ponton. Le reste est notre affaire.\n\nPréparons la saison 2027 maintenant.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#yachting #crew #corse #corsica #efoil"
+ },
+ {
   "id": "st-question-le-moniteur-est-il-obligatoire",
   "date": "2027-02-26T12:30",
   "type": "story",
@@ -1199,6 +1294,23 @@
   ],
   "texte_instagram": "",
   "texte_facebook": ""
+ },
+ {
+  "id": "j07-aile-et-mat",
+  "date": "2027-03-04T18:30",
+  "type": "publication",
+  "theme": "Hors saison",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "j07-aile-et-mat-1.jpg",
+   "j07-aile-et-mat-2.jpg",
+   "j07-aile-et-mat-3.jpg"
+  ],
+  "texte_instagram": "Sous la planche, trois pièces font tout le travail.\n\nL’aile avant, c’est la portance : elle soulève la planche hors de l’eau. Plus elle est grande, plus le décollage est lent, stable et facile. On la choisit selon votre poids et votre niveau.\n\nLe mât fixe la hauteur de vol. Court pour débuter, plus long quand on cherche à passer les vagues.\n\nLe stabilisateur, la petite aile arrière, vous tient droit.\n\nTout est réglé avant votre arrivée. Vous n’avez rien à toucher.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#efoil #fliteboard #foil #corse #corsica",
+  "texte_facebook": "Sous la planche, trois pièces font tout le travail.\n\nL’aile avant, c’est la portance : elle soulève la planche hors de l’eau. Plus elle est grande, plus le décollage est lent, stable et facile. On la choisit selon votre poids et votre niveau.\n\nLe mât fixe la hauteur de vol. Court pour débuter, plus long quand on cherche à passer les vagues.\n\nLe stabilisateur, la petite aile arrière, vous tient droit.\n\nTout est réglé avant votre arrivée. Vous n’avez rien à toucher.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#efoil #fliteboard #foil #corse #corsica"
  },
  {
   "id": "st-question-et-si-la-meteo-tourne",
@@ -1291,6 +1403,21 @@
   "texte_facebook": ""
  },
  {
+  "id": "j08-batteries-autonomie",
+  "date": "2027-03-11T18:30",
+  "type": "publication",
+  "theme": "Hors saison",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "j08-batteries-autonomie-1.jpg"
+  ],
+  "texte_instagram": "La question qui revient à chaque réservation : combien de temps ça dure ?\n\nUne heure trente de vol, et une heure pour recharger sur le chargeur rapide. Sur une journée, ça permet d’enchaîner plusieurs sessions, et de faire passer tout le monde.\n\nLa batterie est verrouillée dans la planche, étanche. Vous n’avez jamais à la manipuler ni à la brancher : on s’en occupe entre deux sorties.\n\nPour une journée complète, c’est 400 €.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#efoil #fliteboard #corse #corsica #electrique",
+  "texte_facebook": "La question qui revient à chaque réservation : combien de temps ça dure ?\n\nUne heure trente de vol, et une heure pour recharger sur le chargeur rapide. Sur une journée, ça permet d’enchaîner plusieurs sessions, et de faire passer tout le monde.\n\nLa batterie est verrouillée dans la planche, étanche. Vous n’avez jamais à la manipuler ni à la brancher : on s’en occupe entre deux sorties.\n\nPour une journée complète, c’est 400 €.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#efoil #fliteboard #corse #corsica #electrique"
+ },
+ {
   "id": "st-question-le-seabob-cest-difficile",
   "date": "2027-03-12T12:30",
   "type": "story",
@@ -1364,6 +1491,21 @@
   ],
   "texte_instagram": "",
   "texte_facebook": ""
+ },
+ {
+  "id": "j09-telecommande",
+  "date": "2027-03-18T18:30",
+  "type": "publication",
+  "theme": "Hors saison",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "j09-telecommande-1.jpg"
+  ],
+  "texte_instagram": "Tout le pilotage tient dans une main.\n\nLa télécommande est étanche et elle flotte. Elle affiche la vitesse, la puissance et la batterie. Vingt crans séparent la première accélération de la vitesse maximale.\n\nC’est ce qui rend l’eFoil accessible : on démarre tout en douceur au premier cran, et on monte seulement quand on est prêt. Un débutant ne verra jamais les derniers crans de la journée, et c’est très bien ainsi.\n\nPremière session ? Prenez l’heure avec moniteur.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#efoil #fliteboard #corse #corsica #debutant",
+  "texte_facebook": "Tout le pilotage tient dans une main.\n\nLa télécommande est étanche et elle flotte. Elle affiche la vitesse, la puissance et la batterie. Vingt crans séparent la première accélération de la vitesse maximale.\n\nC’est ce qui rend l’eFoil accessible : on démarre tout en douceur au premier cran, et on monte seulement quand on est prêt. Un débutant ne verra jamais les derniers crans de la journée, et c’est très bien ainsi.\n\nPremière session ? Prenez l’heure avec moniteur.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#efoil #fliteboard #corse #corsica #debutant"
  },
  {
   "id": "st-question-peut-on-plonger-avec",
@@ -1441,6 +1583,23 @@
   "texte_facebook": ""
  },
  {
+  "id": "j10-gilet-casque-leash",
+  "date": "2027-03-25T18:30",
+  "type": "publication",
+  "theme": "Hors saison",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "j10-gilet-casque-leash-1.jpg",
+   "j10-gilet-casque-leash-2.jpg",
+   "j10-gilet-casque-leash-3.jpg"
+  ],
+  "texte_instagram": "Trois pièces qui ne se discutent pas, et qui sont comprises dans la location.\n\nLe gilet, à votre taille, tailles enfant comprises.\n\nLe casque, systématique pour une première session : une planche qui vole revient vite à la surface.\n\nLe leash, relié à votre poignet. S’il se détache, la puissance tombe et la planche s’arrête. C’est la pièce la plus simple du matériel, et la plus importante.\n\nNos modèles sont par ailleurs à propulsion par jet : aucune hélice apparente.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#securite #efoil #seabob #corse #corsica",
+  "texte_facebook": "Trois pièces qui ne se discutent pas, et qui sont comprises dans la location.\n\nLe gilet, à votre taille, tailles enfant comprises.\n\nLe casque, systématique pour une première session : une planche qui vole revient vite à la surface.\n\nLe leash, relié à votre poignet. S’il se détache, la puissance tombe et la planche s’arrête. C’est la pièce la plus simple du matériel, et la plus importante.\n\nNos modèles sont par ailleurs à propulsion par jet : aucune hélice apparente.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#securite #efoil #seabob #corse #corsica"
+ },
+ {
   "id": "st-question-faut-il-reserver-a-lavance",
   "date": "2027-03-26T12:30",
   "type": "story",
@@ -1514,6 +1673,21 @@
   ],
   "texte_instagram": "",
   "texte_facebook": ""
+ },
+ {
+  "id": "j11-hotels",
+  "date": "2027-04-01T18:30",
+  "type": "publication",
+  "theme": "Hors saison",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "j11-hotels-1.jpg"
+  ],
+  "texte_instagram": "Vos clients vous demandent quoi faire sur l’eau. Voilà une réponse qui ne vous coûte rien à mettre en place.\n\nNous livrons l’eFoil et le Seabob à l’hôtel ou sur la plage, nous assurons le briefing et l’encadrement si nécessaire, et nous reprenons le matériel.\n\nVous n’achetez rien, vous ne stockez rien, vous ne formez personne. Vous proposez une activité de plus, et vous êtes rémunéré dessus.\n\nParlons de la saison 2027.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#hotellerie #corse #corsica #efoil #seabob",
+  "texte_facebook": "Vos clients vous demandent quoi faire sur l’eau. Voilà une réponse qui ne vous coûte rien à mettre en place.\n\nNous livrons l’eFoil et le Seabob à l’hôtel ou sur la plage, nous assurons le briefing et l’encadrement si nécessaire, et nous reprenons le matériel.\n\nVous n’achetez rien, vous ne stockez rien, vous ne formez personne. Vous proposez une activité de plus, et vous êtes rémunéré dessus.\n\nParlons de la saison 2027.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#hotellerie #corse #corsica #efoil #seabob"
  },
  {
   "id": "st-question-peut-on-annuler",
@@ -1591,6 +1765,21 @@
   "texte_facebook": ""
  },
  {
+  "id": "j12-villas",
+  "date": "2027-04-08T18:30",
+  "type": "publication",
+  "theme": "Hors saison",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "j12-villas-1.jpg"
+  ],
+  "texte_instagram": "Une villa de standing n’a pas vocation à stocker du matériel nautique : ça s’entretient, ça se charge, ça s’abîme, et ça ne sert que quelques semaines par an.\n\nNous livrons l’eFoil et le Seabob pour la durée du séjour, devant la villa ou sur la plage la plus proche. Briefing aux occupants, reprise à la fin.\n\nPour les propriétaires et les conciergeries, c’est une prestation de plus à proposer, sans investissement et sans logistique.\n\nÉcrivez-nous pour les conditions partenaires.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#villa #conciergerie #corse #corsica #efoil",
+  "texte_facebook": "Une villa de standing n’a pas vocation à stocker du matériel nautique : ça s’entretient, ça se charge, ça s’abîme, et ça ne sert que quelques semaines par an.\n\nNous livrons l’eFoil et le Seabob pour la durée du séjour, devant la villa ou sur la plage la plus proche. Briefing aux occupants, reprise à la fin.\n\nPour les propriétaires et les conciergeries, c’est une prestation de plus à proposer, sans investissement et sans logistique.\n\nÉcrivez-nous pour les conditions partenaires.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#villa #conciergerie #corse #corsica #efoil"
+ },
+ {
   "id": "st-question-y-a-t-il-une-caution",
   "date": "2027-04-09T12:30",
   "type": "story",
@@ -1664,6 +1853,21 @@
   ],
   "texte_instagram": "",
   "texte_facebook": ""
+ },
+ {
+  "id": "j13-equipages-protocole",
+  "date": "2027-04-15T18:30",
+  "type": "publication",
+  "theme": "Hors saison",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "j13-equipages-protocole-1.jpg"
+  ],
+  "texte_instagram": "Travailler avec un équipage, ce n’est pas livrer sur une plage.\n\nNotre protocole à bord : transfert du matériel, arrimage, briefing à l’équipage, mise à l’eau depuis la plateforme arrière, reprise le soir. Housses systématiques sur le pont, rinçage à l’eau douce avant stockage.\n\nRien n’est laissé à l’improvisation sur un pont en teck, et c’est exactement ce qu’attendent les capitaines avec qui nous travaillons.\n\nPréparons vos semaines de juillet et d’août.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#yachting #crew #superyacht #corse #corsica",
+  "texte_facebook": "Travailler avec un équipage, ce n’est pas livrer sur une plage.\n\nNotre protocole à bord : transfert du matériel, arrimage, briefing à l’équipage, mise à l’eau depuis la plateforme arrière, reprise le soir. Housses systématiques sur le pont, rinçage à l’eau douce avant stockage.\n\nRien n’est laissé à l’improvisation sur un pont en teck, et c’est exactement ce qu’attendent les capitaines avec qui nous travaillons.\n\nPréparons vos semaines de juillet et d’août.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#yachting #crew #superyacht #corse #corsica"
  },
  {
   "id": "st-question-livrez-vous-dans-toute-la-corse",
@@ -1741,6 +1945,21 @@
   "texte_facebook": ""
  },
  {
+  "id": "j14-conciergeries",
+  "date": "2027-04-22T18:30",
+  "type": "publication",
+  "theme": "Hors saison",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "j14-conciergeries-1.jpg"
+  ],
+  "texte_instagram": "Comment on travaille avec les conciergeries, en trois lignes.\n\nVous nous donnez une date, un lieu et un nombre de personnes. Nous confirmons la disponibilité dans la journée.\n\nNous gérons le matériel, le moniteur, la livraison et la reprise. Vous gardez la relation client, et vous êtes rémunéré sur la prestation.\n\nUn seul interlocuteur, un seul numéro, et aucune logistique de votre côté.\n\nÉcrivez-nous pour les conditions partenaires.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#conciergerie #corse #corsica #luxurytravel #efoil",
+  "texte_facebook": "Comment on travaille avec les conciergeries, en trois lignes.\n\nVous nous donnez une date, un lieu et un nombre de personnes. Nous confirmons la disponibilité dans la journée.\n\nNous gérons le matériel, le moniteur, la livraison et la reprise. Vous gardez la relation client, et vous êtes rémunéré sur la prestation.\n\nUn seul interlocuteur, un seul numéro, et aucune logistique de votre côté.\n\nÉcrivez-nous pour les conditions partenaires.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#conciergerie #corse #corsica #luxurytravel #efoil"
+ },
+ {
   "id": "st-question-peut-on-prendre-les-deux-le-meme-jour",
   "date": "2027-04-23T12:30",
   "type": "story",
@@ -1814,6 +2033,21 @@
   ],
   "texte_instagram": "",
   "texte_facebook": ""
+ },
+ {
+  "id": "j15-juin-septembre",
+  "date": "2027-04-29T18:30",
+  "type": "publication",
+  "theme": "Hors saison",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "j15-juin-septembre-1.jpg"
+  ],
+  "texte_instagram": "Si vous pouvez choisir vos dates, choisissez juin ou septembre.\n\nL’eau est à la même température qu’en août. La mer est vide. Les créneaux du matin, ceux où la mer est plate, sont libres. Et les plages où l’on vole appartiennent à ceux qui sont là.\n\nEn juillet et en août, ça se mérite : les semaines partent plusieurs mois à l’avance.\n\nIndiquez-nous vos dates, nous confirmons la disponibilité dans la journée.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#corse #corsica #juin #septembre #efoil",
+  "texte_facebook": "Si vous pouvez choisir vos dates, choisissez juin ou septembre.\n\nL’eau est à la même température qu’en août. La mer est vide. Les créneaux du matin, ceux où la mer est plate, sont libres. Et les plages où l’on vole appartiennent à ceux qui sont là.\n\nEn juillet et en août, ça se mérite : les semaines partent plusieurs mois à l’avance.\n\nIndiquez-nous vos dates, nous confirmons la disponibilité dans la journée.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#corse #corsica #juin #septembre #efoil"
  },
  {
   "id": "st-question-faut-il-apporter-quelque-chose",
