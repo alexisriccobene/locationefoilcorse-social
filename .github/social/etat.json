@@ -1,13 +1,46 @@
 {
  "page": "Location EFoil Corse",
  "instagram": "17841477436169796",
- "controle": "2026-11-28T12:56+01:00",
+ "controle": "2026-11-28T13:06+01:00",
  "token": {
   "type": "PAGE",
   "valide": true,
   "expire": "jamais",
   "acces_donnees_jusqu_au": "26/02/2027"
  },
- "stories facebook de la page": [],
+ "stories facebook de la page": [
+  {
+   "post_id": "1154579707193234",
+   "status": "published",
+   "creation_time": "1795867440",
+   "media_type": "photo",
+   "url": "https://facebook.com/stories/122093187183107557/UzpfSVNDOjExNTQ1Nzk3MTM4NTk5MDA=/?view_single=1",
+   "media_id": "122148758493107557"
+  },
+  {
+   "post_id": "2314449566007149",
+   "status": "published",
+   "creation_time": "1795867430",
+   "media_type": "photo",
+   "url": "https://facebook.com/stories/122093187183107557/UzpfSVNDOjIzMTQ0NDk1NzI2NzM4MTU=/?view_single=1",
+   "media_id": "122148758427107557"
+  },
+  {
+   "post_id": "1483837723710729",
+   "status": "published",
+   "creation_time": "1795867426",
+   "media_type": "photo",
+   "url": "https://facebook.com/stories/122093187183107557/UzpfSVNDOjE0ODM4Mzc3MzM3MTA3Mjg=/?view_single=1",
+   "media_id": "122148758391107557"
+  },
+  {
+   "post_id": "2243515639904343",
+   "status": "published",
+   "creation_time": "1795867424",
+   "media_type": "photo",
+   "url": "https://facebook.com/stories/122093187183107557/UzpfSVNDOjIyNDM1MTU2NDMyMzc2NzY=/?view_single=1",
+   "media_id": "122148758379107557"
+  }
+ ],
  "test p10-le-reel-les-coulisses": "Instagram : FINISHED"
 }
