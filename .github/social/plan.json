@@ -646,6 +646,20 @@
   "texte_facebook": ""
  },
  {
+  "id": "p17-reel-jet-sans-helice",
+  "date": "2027-01-13T18:30",
+  "type": "reel",
+  "theme": "Le matériel",
+  "reseaux": [
+   "instagram",
+   "facebook"
+  ],
+  "video": "p17-reel-jet-sans-helice.mp4",
+  "vignette_ms": 5000,
+  "texte_instagram": "Aucune hélice apparente.\n\nNos eFoils sont équipés d'une propulsion par jet. L'eau est aspirée puis rejetée : rien ne tourne à l'air libre, rien n'est exposé. C'est le choix que nous faisons pour tout le monde — les débutants, les enfants, et ceux qui nagent à côté.\n\nLe reste suit la même logique : gilet et casque fournis, leash relié au poignet, et une planche qui détecte son pilote et refuse d'accélérer sans lui.\n\nNous livrons partout en Corse, du 1er avril au 31 octobre. Indiquez-nous vos dates.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#efoil #fliteboard #securite #corse #corsica",
+  "texte_facebook": "Aucune hélice apparente.\n\nNos eFoils sont équipés d'une propulsion par jet. L'eau est aspirée puis rejetée : rien ne tourne à l'air libre, rien n'est exposé. C'est le choix que nous faisons pour tout le monde — les débutants, les enfants, et ceux qui nagent à côté.\n\nLe reste suit la même logique : gilet et casque fournis, leash relié au poignet, et une planche qui détecte son pilote et refuse d'accélérer sans lui.\n\nNous livrons partout en Corse, du 1er avril au 31 octobre. Indiquez-nous vos dates.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#efoil #fliteboard #securite #corse #corsica"
+ },
+ {
   "id": "p02-livraison-a-bord",
   "date": "2027-01-14T18:30",
   "type": "publication",
