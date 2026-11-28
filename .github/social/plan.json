@@ -739,7 +739,7 @@
   "id": "j01-ce-que-comprend-la-location",
   "date": "2027-01-21T18:30",
   "type": "publication",
-  "theme": "Hors saison",
+  "theme": "Hors des pics",
   "reseaux": [
    "instagram",
    "facebook"
@@ -832,7 +832,7 @@
   "id": "j02-carte-cadeau",
   "date": "2027-01-28T18:30",
   "type": "publication",
-  "theme": "Hors saison",
+  "theme": "Hors des pics",
   "reseaux": [
    "instagram",
    "facebook"
@@ -922,7 +922,7 @@
   "id": "j03-livrer-dans-une-crique",
   "date": "2027-02-04T18:30",
   "type": "publication",
-  "theme": "Hors saison",
+  "theme": "Hors des pics",
   "reseaux": [
    "instagram",
    "facebook"
@@ -1027,7 +1027,7 @@
   "id": "j04-mouillage",
   "date": "2027-02-11T18:30",
   "type": "publication",
-  "theme": "Hors saison",
+  "theme": "Hors des pics",
   "reseaux": [
    "instagram",
    "facebook"
@@ -1119,7 +1119,7 @@
   "id": "j05-ilots-du-sud",
   "date": "2027-02-18T18:30",
   "type": "publication",
-  "theme": "Hors saison",
+  "theme": "Hors des pics",
   "reseaux": [
    "instagram",
    "facebook"
@@ -1209,7 +1209,7 @@
   "id": "j06-travailler-avec-un-equipage",
   "date": "2027-02-25T18:30",
   "type": "publication",
-  "theme": "Hors saison",
+  "theme": "Hors des pics",
   "reseaux": [
    "instagram",
    "facebook"
@@ -1299,7 +1299,7 @@
   "id": "j07-aile-et-mat",
   "date": "2027-03-04T18:30",
   "type": "publication",
-  "theme": "Hors saison",
+  "theme": "Hors des pics",
   "reseaux": [
    "instagram",
    "facebook"
@@ -1309,8 +1309,8 @@
    "j07-aile-et-mat-2.jpg",
    "j07-aile-et-mat-3.jpg"
   ],
-  "texte_instagram": "Sous la planche, trois pièces font tout le travail.\n\nL’aile avant, c’est la portance : elle soulève la planche hors de l’eau. Plus elle est grande, plus le décollage est lent, stable et facile. On la choisit selon votre poids et votre niveau.\n\nLe mât fixe la hauteur de vol. Court pour débuter, plus long quand on cherche à passer les vagues.\n\nLe stabilisateur, la petite aile arrière, vous tient droit.\n\nTout est réglé avant votre arrivée. Vous n’avez rien à toucher.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#efoil #fliteboard #foil #corse #corsica",
-  "texte_facebook": "Sous la planche, trois pièces font tout le travail.\n\nL’aile avant, c’est la portance : elle soulève la planche hors de l’eau. Plus elle est grande, plus le décollage est lent, stable et facile. On la choisit selon votre poids et votre niveau.\n\nLe mât fixe la hauteur de vol. Court pour débuter, plus long quand on cherche à passer les vagues.\n\nLe stabilisateur, la petite aile arrière, vous tient droit.\n\nTout est réglé avant votre arrivée. Vous n’avez rien à toucher.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#efoil #fliteboard #foil #corse #corsica"
+  "texte_instagram": "Sous la planche, trois pièces font tout le travail.\n\nL’aile avant, c’est la portance : elle soulève la planche hors de l’eau. Grande aile pour débuter, le décollage est lent et stable. Aile plus petite pour les confirmés, qui cherchent la vitesse et les appuis.\n\nLe mât fixe la hauteur de vol. Court pour débuter, plus long quand on cherche à passer les vagues.\n\nLe stabilisateur, la petite aile arrière, vous tient droit.\n\nTout est réglé avant votre arrivée. Vous n’avez rien à toucher.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#efoil #fliteboard #foil #corse #corsica",
+  "texte_facebook": "Sous la planche, trois pièces font tout le travail.\n\nL’aile avant, c’est la portance : elle soulève la planche hors de l’eau. Grande aile pour débuter, le décollage est lent et stable. Aile plus petite pour les confirmés, qui cherchent la vitesse et les appuis.\n\nLe mât fixe la hauteur de vol. Court pour débuter, plus long quand on cherche à passer les vagues.\n\nLe stabilisateur, la petite aile arrière, vous tient droit.\n\nTout est réglé avant votre arrivée. Vous n’avez rien à toucher.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#efoil #fliteboard #foil #corse #corsica"
  },
  {
   "id": "st-question-et-si-la-meteo-tourne",
@@ -1406,7 +1406,7 @@
   "id": "j08-batteries-autonomie",
   "date": "2027-03-11T18:30",
   "type": "publication",
-  "theme": "Hors saison",
+  "theme": "Hors des pics",
   "reseaux": [
    "instagram",
    "facebook"
@@ -1496,16 +1496,19 @@
   "id": "j09-telecommande",
   "date": "2027-03-18T18:30",
   "type": "publication",
-  "theme": "Hors saison",
+  "theme": "Hors des pics",
   "reseaux": [
    "instagram",
    "facebook"
   ],
   "images": [
-   "j09-telecommande-1.jpg"
+   "j09-telecommande-1.jpg",
+   "j09-telecommande-2.jpg",
+   "j09-telecommande-3.jpg",
+   "j09-telecommande-4.jpg"
   ],
-  "texte_instagram": "Tout le pilotage tient dans une main.\n\nLa télécommande est étanche et elle flotte. Elle affiche la vitesse, la puissance et la batterie. Vingt crans séparent la première accélération de la vitesse maximale.\n\nC’est ce qui rend l’eFoil accessible : on démarre tout en douceur au premier cran, et on monte seulement quand on est prêt. Un débutant ne verra jamais les derniers crans de la journée, et c’est très bien ainsi.\n\nPremière session ? Prenez l’heure avec moniteur.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#efoil #fliteboard #corse #corsica #debutant",
-  "texte_facebook": "Tout le pilotage tient dans une main.\n\nLa télécommande est étanche et elle flotte. Elle affiche la vitesse, la puissance et la batterie. Vingt crans séparent la première accélération de la vitesse maximale.\n\nC’est ce qui rend l’eFoil accessible : on démarre tout en douceur au premier cran, et on monte seulement quand on est prêt. Un débutant ne verra jamais les derniers crans de la journée, et c’est très bien ainsi.\n\nPremière session ? Prenez l’heure avec moniteur.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#efoil #fliteboard #corse #corsica #debutant"
+  "texte_instagram": "Tout le pilotage tient dans une main, et il n’y a que deux commandes.\n\nLa gâchette, sous l’index : on la tient enfoncée, et c’est tout. Elle ne règle pas la vitesse, elle commande le moteur.\n\nLe plus et le moins, sous le pouce : c’est là qu’on choisit l’allure. Vingt crans séparent la première accélération de la vitesse maximale, et un débutant ne verra jamais les derniers.\n\nPour ralentir ou s’arrêter en vol, on relâche la gâchette : la planche ralentit et le foil revient à fleur d’eau. Rien d’autre à savoir.\n\nPremière session ? Prenez l’heure avec moniteur.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#efoil #fliteboard #corse #corsica #debutant",
+  "texte_facebook": "Tout le pilotage tient dans une main, et il n’y a que deux commandes.\n\nLa gâchette, sous l’index : on la tient enfoncée, et c’est tout. Elle ne règle pas la vitesse, elle commande le moteur.\n\nLe plus et le moins, sous le pouce : c’est là qu’on choisit l’allure. Vingt crans séparent la première accélération de la vitesse maximale, et un débutant ne verra jamais les derniers.\n\nPour ralentir ou s’arrêter en vol, on relâche la gâchette : la planche ralentit et le foil revient à fleur d’eau. Rien d’autre à savoir.\n\nPremière session ? Prenez l’heure avec moniteur.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#efoil #fliteboard #corse #corsica #debutant"
  },
  {
   "id": "st-question-peut-on-plonger-avec",
@@ -1583,21 +1586,23 @@
   "texte_facebook": ""
  },
  {
-  "id": "j10-gilet-casque-leash",
+  "id": "j10-securite",
   "date": "2027-03-25T18:30",
   "type": "publication",
-  "theme": "Hors saison",
+  "theme": "Hors des pics",
   "reseaux": [
    "instagram",
    "facebook"
   ],
   "images": [
-   "j10-gilet-casque-leash-1.jpg",
-   "j10-gilet-casque-leash-2.jpg",
-   "j10-gilet-casque-leash-3.jpg"
+   "j10-securite-1.jpg",
+   "j10-securite-2.jpg",
+   "j10-securite-3.jpg",
+   "j10-securite-4.jpg",
+   "j10-securite-5.jpg"
   ],
-  "texte_instagram": "Trois pièces qui ne se discutent pas, et qui sont comprises dans la location.\n\nLe gilet, à votre taille, tailles enfant comprises.\n\nLe casque, systématique pour une première session : une planche qui vole revient vite à la surface.\n\nLe leash, relié à votre poignet. S’il se détache, la puissance tombe et la planche s’arrête. C’est la pièce la plus simple du matériel, et la plus importante.\n\nNos modèles sont par ailleurs à propulsion par jet : aucune hélice apparente.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#securite #efoil #seabob #corse #corsica",
-  "texte_facebook": "Trois pièces qui ne se discutent pas, et qui sont comprises dans la location.\n\nLe gilet, à votre taille, tailles enfant comprises.\n\nLe casque, systématique pour une première session : une planche qui vole revient vite à la surface.\n\nLe leash, relié à votre poignet. S’il se détache, la puissance tombe et la planche s’arrête. C’est la pièce la plus simple du matériel, et la plus importante.\n\nNos modèles sont par ailleurs à propulsion par jet : aucune hélice apparente.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#securite #efoil #seabob #corse #corsica"
+  "texte_instagram": "La sécurité sur un eFoil tient en cinq points. On les répète à chaque briefing.\n\nLe gilet, à votre taille, tailles enfant comprises. Le casque, systématique pour une première session.\n\nLe leash, relié à votre poignet : s’il se détache, la puissance tombe et la planche s’arrête.\n\nLa détection du pilote : tant que personne n’est sur la planche, impossible d’accélérer. Elle ne part jamais toute seule.\n\nEt la chute : à droite, à gauche, en arrière. Jamais en avant. C’est la seule consigne à retenir.\n\nNos modèles sont par ailleurs à propulsion par jet, sans hélice apparente.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#securite #efoil #seabob #corse #corsica",
+  "texte_facebook": "La sécurité sur un eFoil tient en cinq points. On les répète à chaque briefing.\n\nLe gilet, à votre taille, tailles enfant comprises. Le casque, systématique pour une première session.\n\nLe leash, relié à votre poignet : s’il se détache, la puissance tombe et la planche s’arrête.\n\nLa détection du pilote : tant que personne n’est sur la planche, impossible d’accélérer. Elle ne part jamais toute seule.\n\nEt la chute : à droite, à gauche, en arrière. Jamais en avant. C’est la seule consigne à retenir.\n\nNos modèles sont par ailleurs à propulsion par jet, sans hélice apparente.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#securite #efoil #seabob #corse #corsica"
  },
  {
   "id": "st-question-faut-il-reserver-a-lavance",
@@ -1678,7 +1683,7 @@
   "id": "j11-hotels",
   "date": "2027-04-01T18:30",
   "type": "publication",
-  "theme": "Hors saison",
+  "theme": "Hors des pics",
   "reseaux": [
    "instagram",
    "facebook"
@@ -1768,7 +1773,7 @@
   "id": "j12-villas",
   "date": "2027-04-08T18:30",
   "type": "publication",
-  "theme": "Hors saison",
+  "theme": "Hors des pics",
   "reseaux": [
    "instagram",
    "facebook"
@@ -1858,7 +1863,7 @@
   "id": "j13-equipages-protocole",
   "date": "2027-04-15T18:30",
   "type": "publication",
-  "theme": "Hors saison",
+  "theme": "Hors des pics",
   "reseaux": [
    "instagram",
    "facebook"
@@ -1948,7 +1953,7 @@
   "id": "j14-conciergeries",
   "date": "2027-04-22T18:30",
   "type": "publication",
-  "theme": "Hors saison",
+  "theme": "Hors des pics",
   "reseaux": [
    "instagram",
    "facebook"
@@ -2035,19 +2040,19 @@
   "texte_facebook": ""
  },
  {
-  "id": "j15-juin-septembre",
+  "id": "j15-la-saison",
   "date": "2027-04-29T18:30",
   "type": "publication",
-  "theme": "Hors saison",
+  "theme": "Hors des pics",
   "reseaux": [
    "instagram",
    "facebook"
   ],
   "images": [
-   "j15-juin-septembre-1.jpg"
+   "j15-la-saison-1.jpg"
   ],
-  "texte_instagram": "Si vous pouvez choisir vos dates, choisissez juin ou septembre.\n\nL’eau est à la même température qu’en août. La mer est vide. Les créneaux du matin, ceux où la mer est plate, sont libres. Et les plages où l’on vole appartiennent à ceux qui sont là.\n\nEn juillet et en août, ça se mérite : les semaines partent plusieurs mois à l’avance.\n\nIndiquez-nous vos dates, nous confirmons la disponibilité dans la journée.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#corse #corsica #juin #septembre #efoil",
-  "texte_facebook": "Si vous pouvez choisir vos dates, choisissez juin ou septembre.\n\nL’eau est à la même température qu’en août. La mer est vide. Les créneaux du matin, ceux où la mer est plate, sont libres. Et les plages où l’on vole appartiennent à ceux qui sont là.\n\nEn juillet et en août, ça se mérite : les semaines partent plusieurs mois à l’avance.\n\nIndiquez-nous vos dates, nous confirmons la disponibilité dans la journée.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#corse #corsica #juin #septembre #efoil"
+  "texte_instagram": "Notre saison va du 1er avril au 31 octobre, sur toute la Corse.\n\nSept mois pendant lesquels on livre l’eFoil et le Seabob où vous êtes : plage, villa, ponton, mouillage ou directement à bord.\n\nSi vous pouvez choisir vos dates, prenez-les en dehors de juillet et d’août : la mer est vide, les créneaux du matin sont libres, et les plages où l’on vole appartiennent à ceux qui sont là. En pleine saison, les semaines partent plusieurs mois à l’avance.\n\nIndiquez-nous vos dates, nous confirmons la disponibilité dans la journée.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#corse #corsica #saison2027 #efoil #seabob",
+  "texte_facebook": "Notre saison va du 1er avril au 31 octobre, sur toute la Corse.\n\nSept mois pendant lesquels on livre l’eFoil et le Seabob où vous êtes : plage, villa, ponton, mouillage ou directement à bord.\n\nSi vous pouvez choisir vos dates, prenez-les en dehors de juillet et d’août : la mer est vide, les créneaux du matin sont libres, et les plages où l’on vole appartiennent à ceux qui sont là. En pleine saison, les semaines partent plusieurs mois à l’avance.\n\nIndiquez-nous vos dates, nous confirmons la disponibilité dans la journée.\n\nlocationefoilcorse.fr\ncontact@locationfoilcorse.fr\n\n#corse #corsica #saison2027 #efoil #seabob"
  },
  {
   "id": "st-question-faut-il-apporter-quelque-chose",
@@ -2665,7 +2670,7 @@
   "texte_facebook": ""
  },
  {
-  "id": "st-ligne-juin-et-septembre-leau-est-bonne-la-mer-est-vi",
+  "id": "st-ligne-1er-avril-31-octobre-notre-saison",
   "date": "2027-06-27T12:30",
   "type": "story",
   "theme": "En une ligne",
@@ -2674,7 +2679,7 @@
    "facebook"
   ],
   "images": [
-   "story-ligne-juin-et-septembre-leau-est-bonne-la-mer-est-vi.jpg"
+   "story-ligne-1er-avril-31-octobre-notre-saison.jpg"
   ],
   "texte_instagram": "",
   "texte_facebook": ""
